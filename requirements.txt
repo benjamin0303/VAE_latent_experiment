@@ -1,0 +1,11 @@
+# VAE 실험을 위한 필수 패키지들
+torch>=2.0.0
+torchvision>=0.15.0
+diffusers>=0.21.0
+transformers>=4.25.0
+accelerate>=0.20.0
+pillow>=9.0.0
+matplotlib>=3.5.0
+numpy>=1.21.0
+huggingface-hub>=0.16.0
+
